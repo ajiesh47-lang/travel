@@ -1,0 +1,6 @@
+{
+  "name": "Worldclass",
+  "description": "Premium international travel agency offering global tours, holiday packages, luxury travel, and custom vacation planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
